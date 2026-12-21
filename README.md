@@ -8,7 +8,7 @@ A repository focused on the assessment of controls, risk management, and regulat
 | Audit | Framework / Standard | Context | Main Focus | Link |
 | :--- | :--- | :--- | :--- | :--- |
 | **Audit of a Cybersecurity Company** | **NIST SP 800-53A** | Pseudonymized real-life case (EPN — 2026) | Assessment of controls (administrative, operational, and technical), maturity level (1–5 scale), gap analysis, and executive summary. | [View folder](./nist-sp-800-53a-audit/) |
-| **Audit of a Toy Store (Case Study)** | **NIST CSF** | Fictitious case (Google Cybersecurity — 2025) | Definition of scope, safety goals, risk-scale assessment, and general recommendations. | [View folder](./nist-csf-toy-store/) |
+| **Audit of a Toy Store (Case Study)** | **NIST CSF** | Fictitious case (Google Cybersecurity — 2025) | Definition of scope, safety goals, risk-scale assessment, and general recommendations. | [View folder](./security_audit/Botium_toys) |
 
 ## Applied Competencies
 
@@ -30,7 +30,7 @@ Repositorio enfocado en la evaluación de controles, gestión de riesgos y cumpl
 | Auditoría | Marco / Estándar | Contexto | Enfoque Principal | Enlace |
 | :--- | :--- | :--- | :--- | :--- |
 | **Auditoría a Empresa de Ciberseguridad** | **NIST SP 800-53A** | Caso real seudonimizado (EPN — 2026) | Evaluación de controles (administrativos, operacionales y técnicos), nivel de madurez (escala 1–5), análisis de brechas y resumen ejecutivo. | [Ver carpeta](./nist-sp-800-53a-audit/) |
-| **Auditoría a Juguetería (Caso de Estudio)** | **NIST CSF** | Caso ficticio (Google Cybersecurity — 2025) | Definición de alcance, metas de seguridad, evaluación en escala de riesgo y recomendaciones generales. | [Ver carpeta](./nist-csf-toy-store/) |
+| **Auditoría a Juguetería (Caso de Estudio)** | **NIST CSF** | Caso ficticio (Google Cybersecurity — 2025) | Definición de alcance, metas de seguridad, evaluación en escala de riesgo y recomendaciones generales. | [Ver carpeta](./security_audit/Botium_toys) |
 
 ## Competencias Aplicadas
 
